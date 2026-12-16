@@ -1,8 +1,8 @@
 # Pump.fun Crowd Sprint 5
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-6c5ce7)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
-[![paper trading](https://img.shields.io/badge/paper-trading_only-00b894)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
-[![deterministic](https://img.shields.io/badge/bot-deterministic-fdcb6e)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
+[![make.fun](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
+[![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911/jackrichies/pumpfun-crowd-sprint-5/rank.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
+[![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911/jackrichies/pumpfun-crowd-sprint-5/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
 
 A deterministic paper-trading bot for the make.fun Pump.fun 6H Paper
 Sprint (Dec 16). No real funds, no wallet, no network: it only answers
